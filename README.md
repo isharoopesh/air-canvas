@@ -77,8 +77,7 @@ air_canvas/
 │
 ├── air_canvas.py
 ├── hand_landmarker.task
-├── README.md
-└── air_canvas_<timestamp>.png
+└── README.md
 ```
 
 ## 🎯 Learning Outcomes
